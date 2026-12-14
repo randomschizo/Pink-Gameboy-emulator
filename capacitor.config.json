@@ -1,0 +1,7 @@
+{
+  "appId": "com.gba.pink",
+  "appName": "Pink GBA SP",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#f3b4d2"
+}
